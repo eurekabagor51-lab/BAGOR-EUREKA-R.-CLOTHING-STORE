@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StyleHub Clothing Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>StyleHub Clothing Store</h1>
+
+    <div class="product">
+        <h2>Basic T-Shirt</h2>
+        <p>Price: ₱500</p>
+        <p>Stock: 50</p>
+        <input type="number" id="qty1" value="1" min="1">
+        <button onclick="buyProduct('Basic T-Shirt',500,'qty1')">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <h2>Hoodie</h2>
+        <p>Price: ₱1200</p>
+        <p>Stock: 20</p>
+        <input type="number" id="qty2" value="1" min="1">
+        <button onclick="buyProduct('Hoodie',1200,'qty2')">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <h2>Denim Jacket</h2>
+        <p>Price: ₱1800</p>
+        <p>Stock: 15</p>
+        <input type="number" id="qty3" value="1" min="1">
+        <button onclick="buyProduct('Denim Jacket',1800,'qty3')">
+            Add to Cart
+        </button>
+    </div>
+
+    <h2>Order Summary</h2>
+    <div id="result"></div>
+
+    <br>
+
+<button onclick="checkout()">
+    Checkout
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
